@@ -10,4 +10,4 @@ c. Downstream utility in response prediction, adverse outcome prediction, and po
 ## Models
 
 ## License
-This project is licensed under the MIT License. See [LICENSE]() for details.
+This project is licensed under the MIT License. See [LICENSE](https://github.com/istrope/ImmuneMultiFormer/blob/main/LICENSE) for details.
